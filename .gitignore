@@ -1,0 +1,29 @@
+
+venv/
+.venv/
+env/
+
+.env
+*.env
+
+__pycache__/
+*.py[cod]
+
+app.log
+*.log
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+faiss_index/
+venv/
+.venv/
+env/
+
+# Environment secrets
+.env
+
+# Logs
+*.log
+app.log

@@ -1,0 +1,18 @@
+app:
+  name: "Humavolve"
+  version: "1.0.0"
+  description: "A RAG API"
+
+data:
+  vector_index_path: "faiss_index"
+  chunk_size: 500
+  chunk_overlap: 100
+  batch_size: 50
+
+models:
+  embedding_provider: "huggingface"
+  embedding_model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  llm_provider: "gemini"
+  llm_model_name: "gemini-2.5-flash"
+  temperature: 0
+  k_retrieval: 20
